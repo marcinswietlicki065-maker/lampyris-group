@@ -201,7 +201,7 @@
     </div>
   </section>
 
-  <section id="uslugi">
+  <section id="uslugi" class="on-dark svc-band">
     <div class="wrap">
       <div class="sec-head split">
         <div style="display:grid;gap:1rem">
@@ -214,6 +214,7 @@
         <article class="svc">
           <div class="svc-img"><img loading="lazy" src="img/photo-1600493505873-cddd69453072-1000.jpg" alt="Jasny salon z sofą i drewnianym stolikiem"></div>
           <div class="svc-b">
+            <span class="svc-ico"><svg width="26" height="26"><use href="#i-home"/></svg></span>
             <h3>Wykończenie mieszkań</h3>
             <p>Od stanu deweloperskiego do wniesienia mebli.</p>
             <ul><li>gładzie, malowanie, sufity</li><li>podłogi, drzwi, listwy</li><li>elektryka i biały montaż</li></ul>
@@ -223,6 +224,7 @@
         <article class="svc">
           <div class="svc-img"><img loading="lazy" src="img/photo-1584622650111-993a426fbf0a-1000.jpg" alt="Nowoczesna łazienka z prysznicem i szafką"></div>
           <div class="svc-b">
+            <span class="svc-ico"><svg width="26" height="26"><use href="#i-bath"/></svg></span>
             <h3>Łazienki</h3>
             <p>Kompleksowo, z hydroizolacją i równą fugą.</p>
             <ul><li>nowe instalacje i piony</li><li>płytki 60×120 i większe</li><li>odpływ liniowy, walk-in</li></ul>
@@ -232,6 +234,7 @@
         <article class="svc">
           <div class="svc-img"><img loading="lazy" src="img/photo-1792628953142-b18d6db6d6a2-1000.jpg" alt="Wykończone poddasze ze skosami i jasną podłogą"></div>
           <div class="svc-b">
+            <span class="svc-ico"><svg width="26" height="26"><use href="#i-roof"/></svg></span>
             <h3>Strychy i poddasza</h3>
             <p>Ciepły pokój tam, gdzie był nieużywany strych.</p>
             <ul><li>ocieplenie i paroizolacja</li><li>skosy i ścianki kolankowe</li><li>okna dachowe</li></ul>
@@ -241,6 +244,7 @@
         <article class="svc">
           <div class="svc-img"><img loading="lazy" src="img/photo-1705922477242-8040f46c946b-1000.jpg" alt="Jasna klatka schodowa z poręczą"></div>
           <div class="svc-b">
+            <span class="svc-ico"><svg width="26" height="26"><use href="#i-stairs"/></svg></span>
             <h3>Klatki schodowe</h3>
             <p>Dla wspólnot, etapami, bez blokowania przejścia.</p>
             <ul><li>tynki, malowanie, lamperie</li><li>posadzki i stopnie</li><li>balustrady, oświetlenie</li></ul>
@@ -352,10 +356,14 @@
   <section id="o-firmie">
     <div class="wrap about">
       <!-- Wstaw zdjęcie ekipy: <div class="portrait"><img src="ekipa.jpg" alt="Ekipa Lampyris Group na budowie"></div> -->
-      <div class="portrait" aria-hidden="true"><svg class="mark-big" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo-mark"/></svg><span class="cap">Lampyris Group · Trójmiasto</span></div>
+      <div class="about-visual">
+        <div class="portrait"><img loading="lazy" src="img/photo-1600493505873-cddd69453072-1000.jpg" alt="Jasny salon po wykończeniu (zdjęcie poglądowe)"></div>
+        <div class="stat-tile sand"><svg width="28" height="28"><use href="#i-shield"/></svg><b>24</b><span>miesiące gwarancji na piśmie</span></div>
+        <div class="stat-tile dark"><svg width="28" height="28"><use href="#i-doc"/></svg><b>0 zł</b><span>za oględziny i kosztorys</span></div>
+      </div>
       <div class="about-text">
         <span class="eyebrow">O firmie</span>
-        <h2>Jedna ekipa od wyceny do odbioru</h2>
+        <h2>Od wyceny do odbioru, wszystko na piśmie</h2>
         <p>Lampyris Group to firma wykończeniowa z Trójmiasta. Robimy mieszkania pod klucz, łazienki, poddasza i klatki schodowe, zawsze na podstawie pisemnego kosztorysu i umowy.</p>
         <p>Skąd nazwa? <em>Lampyris</em> to po łacinie świetlik. Pracujemy tak, jak on świeci: spokojnie, dokładnie i tak, że widać efekt.</p>
         <p class="quote">„Remont robimy raz, a porządnie. Dlatego cenę i termin zapisujemy w umowie, zanim wejdziemy z narzędziami.”</p>
@@ -433,7 +441,7 @@
         <details><summary>Ile kosztuje wycena?</summary><p>Nic. Przyjazd, oględziny i pisemny kosztorys są bezpłatne i do niczego nie zobowiązują. Decyzję podejmujesz, kiedy masz wszystko na papierze.</p></details>
         <details><summary>Czy kupujecie materiały?</summary><p>Tak, jeśli chcesz. Doradzamy, kupujemy i dowozimy na budowę. Możesz też dostarczyć własne.</p></details>
         <details><summary>Czy muszę być na miejscu w trakcie prac?</summary><p>Nie. Wystarczy przekazać klucze. Decyzje, np. układ płytek, uzgadniamy telefonicznie.</p></details>
-        <details><summary>Pracujecie ze wspólnotami mieszkaniowymi?</summary><p>Tak. Przygotowujemy ofertę dla zarządu, ustalamy harmonogram i wywieszamy ogłoszenia. Fakturę wystawiamy na wspólnotę.</p></details>
+        <details><summary>Pracujecie ze wspólnotami mieszkaniowymi?</summary><p>Tak. Przygotowujemy ofertę dla zarządu, ustalamy harmonogram i wywieszamy ogłoszenia. Rachunek wystawiamy na wspólnotę.</p></details>
       </div>
     </div>
   </section>
@@ -452,6 +460,11 @@
             <div><dt>Telefon</dt><dd><span id="tel">603 536 299</span><button class="copy" type="button" data-copy="tel">Kopiuj</button></dd></div>
             <div><dt>Godziny</dt><dd>pon.–pt. 7:00–18:00, sob. 8:00–13:00</dd></div>
           </dl>
+        </div>
+        <div class="area-card">
+          <span class="area-title"><svg width="18" height="18"><use href="#i-home"/></svg>Obszar działania</span>
+          <ul class="area-list"><li class="main">Gdańsk</li><li class="main">Gdynia</li><li class="main">Sopot</li><li>Rumia</li><li>Reda</li><li>Pruszcz Gdański</li><li>Żukowo</li><li>Kolbudy</li></ul>
+          <small>i okolice do 30 km od Trójmiasta</small>
         </div>
       </div>
     </div>
