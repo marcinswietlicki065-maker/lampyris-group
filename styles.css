@@ -418,3 +418,6 @@ details p{padding:0 0 1.4rem;color:var(--muted);max-width:44rem}
 svg.logo-mark{width:40px;height:40px;border:0;border-radius:0;display:block;flex:none}
 @media (max-width:639px){svg.logo-mark{width:36px;height:36px}}
 .portrait .mark-big{width:clamp(7rem,22vw,11rem);height:auto;color:var(--on-dark)}
+
+/* mobile: krótszy hero, formularz wyżej (punkty powtarza pasek zaufania, Zadzwoń jest w dolnym pasku) */
+@media (max-width:639px){.hero-points{display:none}.hero-cta .btn-ghost-light{display:none}}
