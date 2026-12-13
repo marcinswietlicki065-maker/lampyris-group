@@ -426,3 +426,8 @@ svg.logo-mark{width:40px;height:40px;border:0;border-radius:0;display:block;flex
 .logo-mark{border:0;border-radius:0;width:42px;height:42px}
 .logo-text small{font-weight:600;letter-spacing:.42em;opacity:1;color:var(--sand)}
 .site-head.solid .logo-text small,.site-head.always-solid .logo-text small{color:var(--sand-deep)}
+
+/* dopiski prawne */
+.rodo-note{font-size:.74rem;line-height:1.45;margin:.2rem 0 0}
+.rodo-note a{color:inherit}
+.legal-small{font-size:.8rem;opacity:.75;margin-top:.6rem}
