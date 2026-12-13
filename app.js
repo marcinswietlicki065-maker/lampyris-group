@@ -52,9 +52,9 @@
   var sizeLabel=document.getElementById('size-label'), sizeHint=document.getElementById('size-hint');
   var err=document.getElementById('q-err');
   var STD=['Standard','Komfort','Premium'];
-  var PHONE='+48 500 000 000';
+  var PHONE='603 536 299';
 
-  // stawki robocizny netto [od, do] dla standardu Standard / Komfort / Premium
+  // stawki robocizny (ceny końcowe, bez VAT) [od, do] dla standardu Standard / Komfort / Premium
   var RATES={
     mieszkanie:{unit:'m²',min:20,max:150,def:50,label:'Ile metrów ma mieszkanie?',hint:'Powierzchnia podłogi, orientacyjnie.',r:[[550,700],[700,900],[900,1200]]},
     lazienka:{unit:'m²',min:2,max:15,def:5,label:'Ile metrów ma łazienka?',hint:'Typowa łazienka w bloku ma 3–5 m².',r:[[3000,3800],[3800,4800],[4800,6200]],floor:12000},
@@ -128,7 +128,7 @@
     var name=document.getElementById('q-name'), phone=document.getElementById('q-phone'), rodo=document.getElementById('q-rodo');
     if(!name.value.trim()){err.textContent='Wpisz imię, żebyśmy wiedzieli, jak się do Ciebie zwracać.';name.focus();return}
     if(phone.value.replace(/\D/g,'').length<9){err.textContent='Wpisz numer telefonu (9 cyfr), żebyśmy mogli oddzwonić.';phone.focus();return}
-    if(!rodo.checked){err.textContent='Zaznacz zgodę na kontakt, żebyśmy mogli oddzwonić z wyceną.';rodo.focus();return}
+    if(!rodo.checked){err.textContent='Zaznacz prośbę o kontakt i akceptację regulaminu, żebyśmy mogli oddzwonić.';rodo.focus();return}
     err.textContent='';
     var lead={_subject:'Prośba o darmową wycenę: '+state.type,imie:name.value.trim(),telefon:phone.value.trim(),rodzaj:state.type,wielkosc:sizeText(),
       standard:STD[state.std],miasto:document.getElementById('q-city').value,termin:document.getElementById('q-when').value,opis:document.getElementById('q-msg').value.trim().slice(0,1000)};
