@@ -50,7 +50,7 @@
         opt('ck-mkt','Marketingowe','Dopasowanie reklam w serwisach społecznościowych i wyszukiwarce.',false,false)+
       '</div>'+
       '<div class="cookie-actions">'+
-        '<button type="button" class="btn btn-line" id="ck-reject">Odrzuć</button>'+
+        '<button type="button" class="btn btn-dark" id="ck-reject">Odrzuć</button>'+
         '<button type="button" class="btn btn-line" id="ck-custom">Ustawienia</button>'+
         '<button type="button" class="btn btn-dark" id="ck-all">Akceptuję wszystkie</button>'+
       '</div>';
