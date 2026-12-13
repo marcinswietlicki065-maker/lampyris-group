@@ -421,3 +421,8 @@ svg.logo-mark{width:40px;height:40px;border:0;border-radius:0;display:block;flex
 
 /* mobile: krótszy hero, formularz wyżej (punkty powtarza pasek zaufania, Zadzwoń jest w dolnym pasku) */
 @media (max-width:639px){.hero-points{display:none}.hero-cta .btn-ghost-light{display:none}}
+
+/* logo v2: dom + świetlik */
+.logo-mark{border:0;border-radius:0;width:42px;height:42px}
+.logo-text small{font-weight:600;letter-spacing:.42em;opacity:1;color:var(--sand)}
+.site-head.solid .logo-text small,.site-head.always-solid .logo-text small{color:var(--sand-deep)}
