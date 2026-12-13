@@ -146,3 +146,17 @@
   });
   render();
 })();
+
+/* ---------- pojawianie się sekcji przy przewijaniu ---------- */
+(function(){
+  if(!('IntersectionObserver' in window)) return;
+  var sel='.sec-head,.svc,.pkg,.pain,.step,.about-visual,.about-text,.hoa-list li,.guarantee,.faq details,.price-wrap,.bath-img,.bath-text,.final-actions > *';
+  var els=[].slice.call(document.querySelectorAll(sel));
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){
+    var sib=el.parentElement?[].slice.call(el.parentElement.children).indexOf(el):0;
+    el.style.setProperty('--d',Math.min(sib,5)*0.08+'s');
+    el.classList.add('reveal'); io.observe(el);
+  });
+})();
